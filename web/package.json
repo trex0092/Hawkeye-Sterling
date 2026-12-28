@@ -21,7 +21,7 @@
     "@anthropic-ai/sdk": "^1.11.0",
     "@e965/xlsx": "^0.20.3",
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "@netlify/blobs": "^11.1.9",
+    "@netlify/blobs": "^11.1.15",
     "@netlify/functions": "^6.0.0",
     "@types/swagger-ui-react": "^5.18.0",
     "@upstash/box": "^0.8.3",
